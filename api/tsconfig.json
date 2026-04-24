@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    /* Base Options */
+    "esModuleInterop": true, // Enables compatibility with CommonJS modules
+    "skipLibCheck": true, // Skips type checking of declaration files
+    "target": "es2020", // Target modern JavaScript version
+    "allowJs": true, // Allow JavaScript files to be compiled
+    "resolveJsonModule": true, // Allow importing JSON files
+    "moduleDetection": "force",
+
+    /* Module Resolution */
+    "module": "commonjs", // The standard module system for Node.js/Express
+    "rootDir": "./src", // The root directory of your TypeScript source files
+
+    /* Output */
+    "outDir": "./dist", // Where the compiled JavaScript will go
+    "sourceMap": true, // Generate sourcemaps for debugging
+
+    /* Strictness */
+    "strict": true, // Enable all strict type-checking options
+    "noUnusedLocals": true, // Report errors on unused local variables
+    "noUnusedParameters": true, // Report errors on unused parameters
+    "noImplicitReturns": true,
+
+    /* Type Definitions */
+    "types": ["node"] // IMPORTANT: Includes the type definitions for Node.js
+  },
+  "include": ["src/**/*"], // Tells TypeScript to only look for files inside the src directory
+  "exclude": ["node_modules"] // Exclude the node_modules folder
+}
